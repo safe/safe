@@ -20,5 +20,5 @@
       text { animation: none; }
     }
   </style>
-  <text x="50" y="54" text-anchor="middle" dominant-baseline="central">👋</text>
+  <text x="50" y="54" text-anchor="middle" dominant-baseline="central">👋🏻</text>
 </svg>
